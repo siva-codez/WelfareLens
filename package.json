@@ -1,0 +1,23 @@
+{
+  "name": "welfarelens-monorepo",
+  "version": "1.0.0",
+  "description": "WelfareLens - AI Welfare Decision Intelligence & Explainability Platform",
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "backend": "python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload",
+    "seed": "python backend/seed.py",
+    "test:backend": "pytest backend/tests/test_api.py -v"
+  },
+  "keywords": [
+    "explainable-ai",
+    "shap",
+    "civic-tech",
+    "welfare",
+    "audit",
+    "fairness",
+    "rti"
+  ],
+  "author": "WelfareLens Civic Intelligence Team",
+  "license": "MIT"
+}

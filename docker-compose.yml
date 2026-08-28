@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - SECRET_KEY=welfarelens-production-secret-token-key-2026
+      - DATABASE_URL=sqlite:///welfarelens.db
+    volumes:
+      - ./backend/welfarelens.db:/app/backend/welfarelens.db
+      - ./backend/ml/artifacts:/app/backend/ml/artifacts
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped

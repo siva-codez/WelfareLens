@@ -1,0 +1,485 @@
+{
+  "models": [
+    {
+      "model_name": "Random Forest (Auditing Core)",
+      "model_type": "Random",
+      "accuracy": 0.8628,
+      "precision": 0.879,
+      "recall": 0.9049,
+      "f1_score": 0.8918,
+      "roc_auc": 0.9384,
+      "is_primary": true
+    },
+    {
+      "model_name": "Gradient Boosting Classifier",
+      "model_type": "Gradient",
+      "accuracy": 0.8776,
+      "precision": 0.9067,
+      "recall": 0.8963,
+      "f1_score": 0.9015,
+      "roc_auc": 0.9513,
+      "is_primary": false
+    },
+    {
+      "model_name": "Decision Tree Classifier",
+      "model_type": "Decision",
+      "accuracy": 0.8624,
+      "precision": 0.8835,
+      "recall": 0.8982,
+      "f1_score": 0.8908,
+      "roc_auc": 0.9305,
+      "is_primary": false
+    },
+    {
+      "model_name": "Logistic Regression",
+      "model_type": "Logistic",
+      "accuracy": 0.8532,
+      "precision": 0.8862,
+      "recall": 0.8777,
+      "f1_score": 0.882,
+      "roc_auc": 0.9352,
+      "is_primary": false
+    }
+  ],
+  "primary_model_name": "Random Forest (Auditing Core)",
+  "confusion_matrix": {
+    "true_negative": 1487,
+    "false_positive": 389,
+    "false_negative": 297,
+    "true_positive": 2827
+  },
+  "roc_curve": [
+    {
+      "fpr": 0.0,
+      "tpr": 0.0,
+      "threshold": Infinity
+    },
+    {
+      "fpr": 0.0069,
+      "tpr": 0.4846,
+      "threshold": 0.8357
+    },
+    {
+      "fpr": 0.0133,
+      "tpr": 0.5339,
+      "threshold": 0.8084
+    },
+    {
+      "fpr": 0.0208,
+      "tpr": 0.5711,
+      "threshold": 0.7829
+    },
+    {
+      "fpr": 0.0267,
+      "tpr": 0.6178,
+      "threshold": 0.7569
+    },
+    {
+      "fpr": 0.033,
+      "tpr": 0.654,
+      "threshold": 0.7361
+    },
+    {
+      "fpr": 0.0405,
+      "tpr": 0.6831,
+      "threshold": 0.7199
+    },
+    {
+      "fpr": 0.048,
+      "tpr": 0.7077,
+      "threshold": 0.7033
+    },
+    {
+      "fpr": 0.0544,
+      "tpr": 0.7254,
+      "threshold": 0.6902
+    },
+    {
+      "fpr": 0.0629,
+      "tpr": 0.7452,
+      "threshold": 0.6747
+    },
+    {
+      "fpr": 0.0693,
+      "tpr": 0.7554,
+      "threshold": 0.6665
+    },
+    {
+      "fpr": 0.0778,
+      "tpr": 0.7686,
+      "threshold": 0.6583
+    },
+    {
+      "fpr": 0.0864,
+      "tpr": 0.7868,
+      "threshold": 0.6462
+    },
+    {
+      "fpr": 0.0959,
+      "tpr": 0.8041,
+      "threshold": 0.6318
+    },
+    {
+      "fpr": 0.1039,
+      "tpr": 0.8143,
+      "threshold": 0.6239
+    },
+    {
+      "fpr": 0.1135,
+      "tpr": 0.8287,
+      "threshold": 0.6132
+    },
+    {
+      "fpr": 0.121,
+      "tpr": 0.838,
+      "threshold": 0.6038
+    },
+    {
+      "fpr": 0.1306,
+      "tpr": 0.8454,
+      "threshold": 0.5944
+    },
+    {
+      "fpr": 0.1381,
+      "tpr": 0.8576,
+      "threshold": 0.5824
+    },
+    {
+      "fpr": 0.1525,
+      "tpr": 0.8668,
+      "threshold": 0.5705
+    },
+    {
+      "fpr": 0.1615,
+      "tpr": 0.8771,
+      "threshold": 0.5576
+    },
+    {
+      "fpr": 0.1716,
+      "tpr": 0.8876,
+      "threshold": 0.5406
+    },
+    {
+      "fpr": 0.1834,
+      "tpr": 0.8934,
+      "threshold": 0.5268
+    },
+    {
+      "fpr": 0.201,
+      "tpr": 0.9008,
+      "threshold": 0.5082
+    },
+    {
+      "fpr": 0.2116,
+      "tpr": 0.9085,
+      "threshold": 0.4955
+    },
+    {
+      "fpr": 0.2329,
+      "tpr": 0.9171,
+      "threshold": 0.4774
+    },
+    {
+      "fpr": 0.2473,
+      "tpr": 0.9264,
+      "threshold": 0.4576
+    },
+    {
+      "fpr": 0.2649,
+      "tpr": 0.9309,
+      "threshold": 0.443
+    },
+    {
+      "fpr": 0.2841,
+      "tpr": 0.9385,
+      "threshold": 0.4217
+    },
+    {
+      "fpr": 0.2996,
+      "tpr": 0.9446,
+      "threshold": 0.4026
+    },
+    {
+      "fpr": 0.3113,
+      "tpr": 0.9494,
+      "threshold": 0.3874
+    },
+    {
+      "fpr": 0.33,
+      "tpr": 0.9581,
+      "threshold": 0.3648
+    },
+    {
+      "fpr": 0.3609,
+      "tpr": 0.9661,
+      "threshold": 0.3413
+    },
+    {
+      "fpr": 0.3731,
+      "tpr": 0.9699,
+      "threshold": 0.3323
+    },
+    {
+      "fpr": 0.4014,
+      "tpr": 0.9744,
+      "threshold": 0.3171
+    },
+    {
+      "fpr": 0.4344,
+      "tpr": 0.9786,
+      "threshold": 0.3049
+    },
+    {
+      "fpr": 0.4675,
+      "tpr": 0.9827,
+      "threshold": 0.2912
+    },
+    {
+      "fpr": 0.5469,
+      "tpr": 0.9866,
+      "threshold": 0.27
+    },
+    {
+      "fpr": 0.6151,
+      "tpr": 0.991,
+      "threshold": 0.2533
+    },
+    {
+      "fpr": 0.6812,
+      "tpr": 0.9949,
+      "threshold": 0.2402
+    },
+    {
+      "fpr": 0.8305,
+      "tpr": 0.9987,
+      "threshold": 0.2083
+    },
+    {
+      "fpr": 1.0,
+      "tpr": 1.0,
+      "threshold": 0.0
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "document_completeness",
+      "importance": 0.3237
+    },
+    {
+      "feature": "previous_rejection",
+      "importance": 0.1768
+    },
+    {
+      "feature": "income",
+      "importance": 0.1076
+    },
+    {
+      "feature": "bank_account",
+      "importance": 0.0873
+    },
+    {
+      "feature": "distance_to_office",
+      "importance": 0.0556
+    },
+    {
+      "feature": "aadhaar_verified",
+      "importance": 0.0554
+    },
+    {
+      "feature": "village",
+      "importance": 0.0437
+    },
+    {
+      "feature": "digital_literacy",
+      "importance": 0.0236
+    },
+    {
+      "feature": "previous_benefit",
+      "importance": 0.0183
+    },
+    {
+      "feature": "application_delay_days",
+      "importance": 0.0154
+    },
+    {
+      "feature": "employment_status",
+      "importance": 0.0126
+    },
+    {
+      "feature": "disability_status",
+      "importance": 0.012
+    },
+    {
+      "feature": "block",
+      "importance": 0.0117
+    },
+    {
+      "feature": "scheme_type",
+      "importance": 0.0116
+    },
+    {
+      "feature": "housing_type",
+      "importance": 0.0091
+    },
+    {
+      "feature": "applicant_age",
+      "importance": 0.0084
+    },
+    {
+      "feature": "land_ownership",
+      "importance": 0.0079
+    },
+    {
+      "feature": "family_size",
+      "importance": 0.0078
+    },
+    {
+      "feature": "education_level",
+      "importance": 0.0056
+    },
+    {
+      "feature": "gender",
+      "importance": 0.003
+    },
+    {
+      "feature": "district",
+      "importance": 0.003
+    }
+  ],
+  "global_shap_importances": [
+    {
+      "feature": "document_completeness",
+      "feature_name": "Document Completeness Rate",
+      "mean_abs_shap": 0.1306,
+      "category": "DOCUMENTATION"
+    },
+    {
+      "feature": "previous_rejection",
+      "feature_name": "Prior Application History",
+      "mean_abs_shap": 0.1,
+      "category": "PROCESS"
+    },
+    {
+      "feature": "income",
+      "feature_name": "Annual Household Income",
+      "mean_abs_shap": 0.063,
+      "category": "ECONOMIC"
+    },
+    {
+      "feature": "bank_account",
+      "feature_name": "Active Bank Account Linked",
+      "mean_abs_shap": 0.0416,
+      "category": "DOCUMENTATION"
+    },
+    {
+      "feature": "previous_benefit",
+      "feature_name": "Prior Scheme Beneficiary",
+      "mean_abs_shap": 0.0292,
+      "category": "PROCESS"
+    },
+    {
+      "feature": "distance_to_office",
+      "feature_name": "Distance to Processing Block Office",
+      "mean_abs_shap": 0.023,
+      "category": "GEOGRAPHIC"
+    },
+    {
+      "feature": "aadhaar_verified",
+      "feature_name": "Aadhaar Identity Verification",
+      "mean_abs_shap": 0.0227,
+      "category": "DOCUMENTATION"
+    },
+    {
+      "feature": "digital_literacy",
+      "feature_name": "Digital Literacy Level",
+      "mean_abs_shap": 0.0221,
+      "category": "DEMOGRAPHIC"
+    },
+    {
+      "feature": "employment_status",
+      "feature_name": "Employment Classification",
+      "mean_abs_shap": 0.016,
+      "category": "ECONOMIC"
+    },
+    {
+      "feature": "village",
+      "feature_name": "Village Infrastructure & Location",
+      "mean_abs_shap": 0.0154,
+      "category": "GEOGRAPHIC"
+    },
+    {
+      "feature": "disability_status",
+      "feature_name": "Disability Welfare Status",
+      "mean_abs_shap": 0.0133,
+      "category": "DEMOGRAPHIC"
+    },
+    {
+      "feature": "scheme_type",
+      "feature_name": "Welfare Scheme Type",
+      "mean_abs_shap": 0.0084,
+      "category": "PROCESS"
+    },
+    {
+      "feature": "housing_type",
+      "feature_name": "Housing Category (Kutcha/Pucca)",
+      "mean_abs_shap": 0.0076,
+      "category": "ECONOMIC"
+    },
+    {
+      "feature": "block",
+      "feature_name": "Block Jurisdiction",
+      "mean_abs_shap": 0.0071,
+      "category": "GEOGRAPHIC"
+    },
+    {
+      "feature": "application_delay_days",
+      "feature_name": "Administrative Processing Delay",
+      "mean_abs_shap": 0.0066,
+      "category": "PROCESS"
+    },
+    {
+      "feature": "family_size",
+      "feature_name": "Family Household Size",
+      "mean_abs_shap": 0.0063,
+      "category": "DEMOGRAPHIC"
+    },
+    {
+      "feature": "education_level",
+      "feature_name": "Education Qualification",
+      "mean_abs_shap": 0.002,
+      "category": "DEMOGRAPHIC"
+    },
+    {
+      "feature": "district",
+      "feature_name": "District Administration",
+      "mean_abs_shap": 0.0015,
+      "category": "GEOGRAPHIC"
+    },
+    {
+      "feature": "applicant_age",
+      "feature_name": "Applicant Age",
+      "mean_abs_shap": 0.0014,
+      "category": "DEMOGRAPHIC"
+    },
+    {
+      "feature": "gender",
+      "feature_name": "Applicant Gender",
+      "mean_abs_shap": 0.0014,
+      "category": "DEMOGRAPHIC"
+    },
+    {
+      "feature": "land_ownership",
+      "feature_name": "Agricultural Landholding (Acres)",
+      "mean_abs_shap": 0.0012,
+      "category": "ECONOMIC"
+    }
+  ],
+  "dataset_summary": {
+    "total_records": 25000,
+    "train_records": 20000,
+    "test_records": 5000,
+    "rejection_rate": 0.6247,
+    "approval_rate": 0.3753
+  },
+  "responsible_ai_note": "Model performance alone does not prove that a decision system is fair. High predictive accuracy can co-occur with disparate regional documentation barriers. Statistical and fairness audits must accompany model evaluation."
+}
